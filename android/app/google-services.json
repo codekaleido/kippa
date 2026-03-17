@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "700031411566",
+    "project_id": "kippa-c47be",
+    "storage_bucket": "kippa-c47be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700031411566:android:5935c358b4848df66c8d7f",
+        "android_client_info": {
+          "package_name": "com.example.kippa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6DD9559QHy2CU-lwpYFH2il9Tmm37MUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700031411566:android:2793c7a3d97a13ac6c8d7f",
+        "android_client_info": {
+          "package_name": "com.kippa.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6DD9559QHy2CU-lwpYFH2il9Tmm37MUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
